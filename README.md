@@ -73,6 +73,8 @@ npm run dev
 4. 点击「模拟并提交 +1」，在钱包核对方法和网络后确认；页面等待 receipt 成功后刷新计数。
 5. Ctrl+C 停止链，数据随之清空。也可复制 `.env.example` 为 `.env.local` 配置合约地址，修改后重启 Vite。
 
+如果默认端口被占用，运行 `LOCAL_CHAIN_PORT=0 npm run chain`。把终端输出的 `VITE_LOCAL_RPC_URL` 和 `VITE_COUNTER_ADDRESS` 存到 `.env.local` 后重启 Vite。如果钱包已保存链 ID `31337`，也需要把该测试网络的 RPC 改成同一个地址。
+
 只在本地链开放写操作。移动端钱包内置浏览器支持注入 Provider；手机扫码、普通移动浏览器跳钱包请看独立 WalletConnect 配方。本地 RPC 默认只监听本机，真机测试建议使用测试网，不公开暴露 Ganache。
 
 ## 更多库与复制代码

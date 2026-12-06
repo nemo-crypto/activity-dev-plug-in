@@ -139,7 +139,7 @@ export function WalletDemo() {
             chainId: '0x7a69',
             chainName: localChain.name,
             nativeCurrency: localChain.nativeCurrency,
-            rpcUrls: ['http://127.0.0.1:8545'],
+            rpcUrls: [...localChain.rpcUrls.default.http],
           },
         ],
       });
