@@ -19,6 +19,12 @@
 
 [组件目录](docs/catalog.md)
 
+### 观察 Counter 从读取到确认
+
+运行 `npm run test:contract`，打开测试并按顺序标出本地部署、初次读取、模拟、广播、确认和事件检查。
+
+找到哪一条断言证明最终计数发生变化，再回到钱包示例对照用户看到的状态。 [查看相关代码或说明](tests/contract.test.mjs)
+
 ## 快速运行
 
 需要 Node.js 22+、npm。
